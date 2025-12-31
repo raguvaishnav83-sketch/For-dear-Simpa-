@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year Simpa 💖</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        background: #ffd6e8;
+        font-family: 'Segoe UI', sans-serif;
+        color: #5a2a3c;
+        overflow-x: hidden;
+    }
+
+    .container {
+        padding: 50px 20px;
+        max-width: 600px;
+        margin: auto;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 2.2em;
+        margin-bottom: 10px;
+    }
+
+    .name {
+        font-size: 2em;
+        margin-bottom: 30px;
+        color: #ff4f9a;
+        text-shadow:
+            0 0 5px #ff9acb,
+            0 0 10px #ff9acb,
+            0 0 20px #ff7eb6;
+        animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+        from {
+            text-shadow:
+                0 0 5px #ff9acb,
+                0 0 10px #ff9acb;
+        }
+        to {
+            text-shadow:
+                0 0 10px #ff7eb6,
+                0 0 20px #ff7eb6;
+        }
+    }
+
+    .text {
+        font-size: 1.1em;
+        line-height: 1.8;
+        margin-bottom: 30px;
+        min-height: 90px;
+    }
+
+    .from {
+        margin-top: 40px;
+        font-size: 1.2em;
+        opacity: 0;
+        transition: opacity 2s ease;
+    }
+
+    /* Hearts */
+    .heart {
+        position: fixed;
+        top: -10px;
+        color: rgba(255, 105, 180, 0.6);
+        font-size: 14px;
+        animation: fall linear infinite;
+        z-index: -1;
+    }
+
+    @keyframes fall {
+        0% {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        100% {
+            transform: translateY(100vh);
+            opacity: 0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>✨ Happy New Year ✨</h1>
+    <div class="name">Simpa 💕</div>
+
+    <div id="typing1" class="text"></div>
+    <div id="typing2" class="text"></div>
+
+    <div id="from" class="from">From Deepu ♥️</div>
+</div>
+
+<script>
+    const text1 = "“Every new year is a fresh beginning, filled with hope, warmth, and beautiful moments waiting to happen.”";
+    const text2 = "I wish this new year brings more smiles, more laughter, more crazy moments, more cravings, more happiness, in your life.";
+
+    function typeText(element, text, speed, callback) {
+        let i = 0;
+        function typing() {
+            if (i < text.length) {
+                element.innerHTML += text.charAt(i);
+                i++;
+                setTimeout(typing, speed);
+            } else if (callback) {
+                setT
